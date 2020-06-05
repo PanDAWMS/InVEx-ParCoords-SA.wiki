@@ -141,8 +141,8 @@ where the variables are:
 	...
 
 	// Create ParCoords object
-	var PCobject1 = new ParallelCoordinates("ParallelCoordinatesGraph1", features1, objects1, null, null);
-	var PCobject2 = new ParallelCoordinates("ParallelCoordinatesGraph2", features2, objects2, null, null);
+	var PCobject1 = new ParallelCoordinates("ParallelCoordinatesGraph1", features1, objects1, null, null);    // Parallel Coordinates with blue lines
+	var PCobject2 = new ParallelCoordinates("ParallelCoordinatesGraph2", features2, objects2, "color_feature_name", null);    // Parallel coodinates with lines colored by a feature name
 
 	</script>
 
