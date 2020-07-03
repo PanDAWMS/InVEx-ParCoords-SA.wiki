@@ -2,7 +2,7 @@ First, please refer to [Integration with a JS project page](Integration-with-a-J
 
 ## Add necessary CSS
 
-Add `spa.css` to the head tag of the index.html.
+Add `spa.css` to the `<head>` tag of the index.html.
 
 ```html
 <link rel="stylesheet" href="assets/css/spa.css">
